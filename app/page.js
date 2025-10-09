@@ -921,7 +921,7 @@ export default function JapaneseLearningApp() {
       {/* Footer */}
       <footer className="bg-white border-t mt-12">
         <div className="container mx-auto px-4 py-6 text-center text-muted-foreground">
-          <p>日本語学習 - Platform Pembelajaran Bahasa Jepang © 2025</p>
+          <p>jikri.learn - Platform Pembelajaran Bahasa Jepang © 2025</p>
         </div>
       </footer>
     </div>
