@@ -1,16 +1,17 @@
+import { Inter } from 'next/font/google'
 import './globals.css'
 
+const inter = Inter({ subsets: ['latin'] })
+
 export const metadata = {
-  title: 'Next.js MongoDB Template',
-  description: 'A simple template with App Router, MongoDB, and shadcn/ui',
+  title: '日本語学習 - Belajar Bahasa Jepang',
+  description: 'Platform pembelajaran bahasa Jepang lengkap dan interaktif dengan Hiragana, Katakana, Kanji, Tata Bahasa, dan Kosakata',
 }
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
-      <body>
-        {children}
-      </body>
+    <html lang="id">
+      <body className={inter.className}>{children}</body>
     </html>
   )
 }
