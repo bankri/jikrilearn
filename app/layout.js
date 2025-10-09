@@ -4,7 +4,7 @@ import './globals.css'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata = {
-  title: '日本語学習 - Belajar Bahasa Jepang',
+  title: 'jikri.learn - Belajar Bahasa Jepang',
   description: 'Platform pembelajaran bahasa Jepang lengkap dan interaktif dengan Hiragana, Katakana, Kanji, Tata Bahasa, dan Kosakata',
 }
 
