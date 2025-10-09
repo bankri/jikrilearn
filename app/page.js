@@ -365,7 +365,7 @@ export default function JapaneseLearningApp() {
           <div className="flex items-center justify-between h-16">
             <div className="flex items-center space-x-2">
               <BookOpen className="w-8 h-8 text-red-600" />
-              <h1 className="text-2xl font-bold bg-gradient-to-r from-red-600 to-blue-600 bg-clip-text text-transparent">日本語学習</h1>
+              <h1 className="text-2xl font-bold bg-gradient-to-r from-red-600 to-blue-600 bg-clip-text text-transparent">jikri.learn</h1>
             </div>
             <div className="hidden md:flex space-x-1">
               <Button variant={activeSection === 'home' ? 'default' : 'ghost'} onClick={() => setActiveSection('home')}>Beranda</Button>
